@@ -1,3 +1,26 @@
+```python=
+import re
+
+# Open the input file for reading
+with open('input.txt', 'r') as file:
+    # Read the content of the file
+    content = file.read()
+
+# Define the regular expression pattern for extracting URLs
+pattern = r'(https?://[^\s\)]+)'
+
+# Find all URLs in the content using the regular expression
+urls = re.findall(pattern, content)
+
+# Open the output file for writing
+with open('output.txt', 'w') as output_file:
+    # Write each URL in the specified format to the output file
+    svgWidth="{svgWidth}"
+    svgHeight="{svgHeight}"
+    for url in urls:
+        output_file.write(f'<DVDLogo width={svgWidth} height={svgHeight} imgURL="{url}"/>\n')
+```
+
 ![verilog](https://img.shields.io/badge/-Verilog-0d1117?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBpZD0ibG9nb3NhbmR0eXBlc19jb20iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDE1MCAxNTAiPjxzdHlsZT4uc3Qxe2ZpbGw6I2IzMWUzYn0uc3Qye2ZpbGw6I2VlM2EyNX08L3N0eWxlPjxwYXRoIGQ9Ik0wIDBoMTUwdjE1MEgwVjB6IiBmaWxsPSJub25lIiBpZD0iTGF5ZXJfMyIvPjxnIGlkPSJ4aWxpbngiPjxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik01NC4zIDEwMi45bDI0LjYtMjguMS0yNC42LTI4LjEgMjQuNi0yOC40SDQyLjdMMTguMSA0Ni43bDI0LjYgMjguMS0yNC42IDI4LjFMNDIuNyAxMzFoMzYuMnpNMTI3LjcgMTguM0g3OC45bDI0LjIgMjguNHpNNzguOSAxMzEuNGg0OC44bC0yNC42LTI4LjV6Ii8+PHBhdGggY2xhc3M9InN0MiIgZD0iTTE4LjEgNDYuN2wyNC42LTI4LjRoMzYuMkw1NC4zIDQ2Ljd6TTE4LjEgMTAyLjlsMjQuNi0yOC4xaDM2LjJsLTI0LjYgMjguMXpNMTI3LjcgMTguM0g3OC45bDI0LjIgMjguNHoiLz48L2c+PC9zdmc+)&nbsp;
 ![raspberrypi](https://img.shields.io/badge/-Embedded%20Systems-0d1117?style=flat-square&logo=raspberrypi)&nbsp;
 ![arduino](https://img.shields.io/badge/-arduino-0d1117?style=flat-square&logo=arduino)&nbsp;
